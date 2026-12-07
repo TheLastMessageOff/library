@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mur des soutiens · The Last Message</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Last Message">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://thelastmessageoff.github.io/library/soutiens.html">
+<meta property="og:title" content="Mur des soutiens · The Last Message">
+<meta property="og:description" content="Founding Supporters 2026 : les noms des soutiens iront dans les crédits du jeu, pour toujours. Dès 2 $ par mois.">
+<meta property="og:image" content="https://thelastmessageoff.github.io/library/img/og_soutiens.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mur des soutiens · The Last Message">
+<meta name="twitter:description" content="Founding Supporters 2026 : les noms des soutiens iront dans les crédits du jeu, pour toujours. Dès 2 $ par mois.">
+<meta name="twitter:image" content="https://thelastmessageoff.github.io/library/img/og_soutiens.jpg">
+
+<meta name="theme-color" content="#1c1912">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Mur des soutiens : la même page sombre que les visuels Patreon, les noms en grand, classés par niveau. */
+:root{--ink:#f1ebdd;--mute:#bdb4a2;--gold:#e0b85c;--line:rgba(255,255,255,.14);--bg:#16130d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}.wrap{max-width:1100px;margin:0 auto;padding:0 max(4vw,16px)}
+header{border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:18px}
+.back{color:var(--mute);text-decoration:none;font-weight:500;padding:10px 0}.back:hover{color:#fff}
+.lang{display:flex;gap:2px}.lang button{border:0;background:none;font:600 13.5px "Schibsted Grotesk";color:var(--mute);padding:8px;cursor:pointer;border-radius:6px;min-height:36px}.lang button[aria-pressed=true]{color:#fff;background:rgba(255,255,255,.1)}
+.top{position:relative;overflow:hidden}
+.top img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35}
+.top .wrap{position:relative;padding-block:clamp(64px,9vw,120px) clamp(40px,6vw,72px);text-align:center}
+.ar{font-family:Amiri,serif;color:var(--gold);font-size:clamp(30px,4vw,44px);line-height:1.2;display:block}
+h1{margin:6px 0 0;font-size:clamp(44px,7vw,84px);font-weight:800;letter-spacing:-.035em;line-height:1}
+.top p{margin:18px auto 0;color:#e2dbcc;max-width:54ch;font-size:18px}
+.tier{padding:44px 0;border-top:1px solid var(--line)}
+.tier h2{margin:0;font-size:15px;font-weight:700;color:var(--gold)}.tier h2 span{color:var(--mute);font-weight:500;margin-inline-start:8px}
+.names{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px 28px;margin-top:20px}
+.names div{font-size:clamp(22px,2.4vw,30px);font-weight:600;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.tag{font-size:12px;font-weight:700;color:#1c1912;background:var(--gold);border-radius:5px;padding:2px 7px;letter-spacing:.02em}
+.t3 .names{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.t3 .names div{font-size:clamp(26px,3vw,38px)}
+.why{border-top:1px solid var(--line);padding:56px 0}
+.why h2{margin:0;font-size:clamp(28px,3.4vw,40px);font-weight:800;letter-spacing:-.02em}
+.why .lede{color:var(--mute);margin:10px 0 0;max-width:60ch}
+.why ol{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px}
+.why li{border-top:2px solid var(--gold);padding-top:14px}.why li b{display:block;font-size:18px}.why li span{color:var(--mute)}
+.join{margin:12px 0 72px;padding:32px;border:1px solid var(--line);border-radius:16px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.join b{font-size:22px;display:block}.join span{color:var(--mute)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;background:var(--gold);color:#1c1912}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+html[lang=ar] body,html[lang=ar] .lang button{font-family:"IBM Plex Sans Arabic","Schibsted Grotesk",system-ui,sans-serif}html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] b{letter-spacing:0!important}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="index.html" aria-label="The Last Message"><img src="img/logo_text_gold.png" alt="The Last Message" style="height:56px;width:auto;display:block"></a>
+  <div style="display:flex;gap:14px;align-items:center"><a class="back" href="index.html" data-i="back"></a><div class="lang" role="group" aria-label="Langue"><button data-l="fr">FR</button><button data-l="en">EN</button><button data-l="ar" lang="ar">ع</button></div></div>
+</div></header>
+<section class="top"><img src="img/founding.webp" alt=""><div class="wrap">
+  <span class="ar" lang="ar">جزاكم الله خيرا</span>
+  <h1 data-i="title"></h1>
+  <p data-i="sub"></p>
+</div></section>
+<main class="wrap">
+  <div id="tiers"></div>
+  <section class="why"><h2 data-i="whyT"></h2><p class="lede" data-i="whyS"></p><ol id="why"></ol></section>
+  <div class="join"><div><b data-i="joinT"></b><span data-i="joinS"></span></div><a class="btn" href="https://www.patreon.com/TheLastMessage/membership" data-i="joinB"></a></div>
+</main>
+<script src="data.js"></script>
+<script>{
+const S = window.SITE;
+const T = {
+  fr: { back: 'Retour au site', title: 'Mur des soutiens', sub: "Founding Supporters 2026. Merci à toutes celles et ceux qui soutiennent le projet sur Patreon. Vos noms iront dans les crédits du jeu, pour toujours.",
+    whyT: 'Ce que votre soutien rend possible', whyS: "Je suis étudiant et je construis ce projet seul. Voici ce que vous permettez vraiment :",
+    why: [['Du temps pour construire', 'entre les examens et le jeu'], ['Les bons outils', 'voix arabes, assets, logiciels'], ['La liberté de rester fidèle', "pas d'investisseurs, aucun compromis sur l'histoire"], ['La preuve que cette histoire compte', 'des gens veulent ce jeu']],
+    joinT: "Rejoins le mur avant le 31 décembre", joinS: 'Ton nom ira dans les crédits du jeu. Dès 2 $ par mois.', joinB: 'Rejoindre sur Patreon', tags: { '1st': '1er', '2nd': '2e', new: 'Nouveau' } },
+  en: { back: 'Back to the site', title: 'Supporters Wall', sub: 'Founding Supporters 2026. Thank you to everyone supporting the project on Patreon. Your names go in the game credits, forever.',
+    whyT: 'What your support makes possible', whyS: "I'm a student, building this alone. Here is what you really make possible:",
+    why: [['Time to build', 'between exams and the game'], ['The right tools', 'Arabic voices, assets, software'], ['Freedom to stay authentic', 'no investors, no compromise on the story'], ['Proof that this story matters', 'that people want this game']],
+    joinT: 'Join the wall before December 31', joinS: 'Your name goes in the game credits. From $2 a month.', joinB: 'Join on Patreon', tags: { '1st': '1st', '2nd': '2nd', new: 'New' } },
+  ar: { back: 'العودة إلى الموقع', title: 'جدار الداعمين', sub: 'الداعمون المؤسسون 2026. شكرًا لكل من يدعم المشروع على Patreon. ستُكتب أسماؤكم في شارة اللعبة إلى الأبد.',
+    whyT: 'ما يتيحه دعمكم', whyS: 'أنا طالب، وأبني هذا المشروع وحدي. وهذا ما تتيحونه فعلًا:',
+    why: [['وقت للبناء', 'بين الامتحانات واللعبة'], ['الأدوات المناسبة', 'أصوات عربية، وأصول، وبرامج'], ['حرية البقاء أمينًا', 'بلا مستثمرين، وبلا تنازل في القصة'], ['دليل على أن هذه القصة مهمة', 'وأن الناس يريدون هذه اللعبة']],
+    joinT: 'انضم إلى الجدار قبل 31 ديسمبر', joinS: 'سيُكتب اسمك في شارة اللعبة. ابتداءً من 2 دولار شهريًا.', joinB: 'انضم على Patreon', tags: { '1st': 'الأول', '2nd': 'الثاني', new: 'جديد' } }
+};
+const LANGS = ['fr', 'en', 'ar'];
+let lang = null; try { lang = JSON.parse(localStorage.getItem('tlm_lang')); } catch {}
+if (!LANGS.includes(lang)) { lang = 'en'; for (const l of (navigator.languages || [navigator.language || ''])) { const c = String(l).slice(0, 2).toLowerCase(); if (LANGS.includes(c)) { lang = c; break; } } }
+const esc = v => String(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const names = { 3: ['Companion', 10], 2: ['Explorer', 5], 1: ['Traveller', 2] };
+function render() {
+  const t = T[lang]; document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-i]').forEach(el => { el.textContent = t[el.dataset.i]; });
+  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === lang)));
+  document.getElementById('tiers').innerHTML = [3, 2, 1].map(l => `<section class="tier t${l}"><h2>${names[l][0]}<span>${names[l][1]} $</span></h2>
+    <div class="names">${(S.supporters[l] || []).map(([n, tag]) => `<div>${esc(n)}${tag ? `<span class="tag">${esc(t.tags[tag] || tag)}</span>` : ''}</div>`).join('')}</div></section>`).join('');
+  document.getElementById('why').innerHTML = t.why.map(([a, b]) => `<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('');
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (!b) return; lang = b.dataset.l; try { localStorage.setItem('tlm_lang', JSON.stringify(lang)); } catch {} render(); });
+render();
+}</script>
+</body>
+</html>

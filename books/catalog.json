@@ -1,0 +1,275 @@
+{
+ "version": 1,
+ "books": [
+  {
+   "id": "ibn_ishaq",
+   "title": "السيرة النبوية لابن إسحاق",
+   "author": "محمد بن إسحاق (ت 151 هـ)",
+   "lang": "ar",
+   "cat": "sira",
+   "era": "IIe s. H",
+   "source": "Wikisource (ar), rawāya de Yūnus ibn Bukayr",
+   "license": "Domaine public · transcription CC BY-SA",
+   "desc": {
+    "fr": "La plus ancienne biographie du Prophète ﷺ qui nous soit parvenue, par Ibn Isḥāq, dans la transmission de Yūnus ibn Bukayr : les ancêtres du Prophète, sa naissance, sa jeunesse et le début de la mission.",
+    "en": "The oldest surviving biography of the Prophet ﷺ, by Ibn Ishaq, in the transmission of Yunus ibn Bukayr: his ancestors, birth, youth and the start of the mission.",
+    "ar": "أقدم سيرة نبوية وصلت إلينا، لمحمد بن إسحاق برواية يونس بن بكير: نسب النبي ﷺ ومولده ونشأته وبداية البعثة."
+   },
+   "chapters": 30,
+   "chars": 249635,
+   "cover": "covers/ibn_ishaq.jpg"
+  },
+  {
+   "id": "ibn_hisham",
+   "title": "سيرة ابن هشام (المجلد الأول)",
+   "author": "عبد الملك بن هشام (ت 218 هـ)",
+   "lang": "ar",
+   "cat": "sira",
+   "era": "IIIe s. H",
+   "source": "Wikisource (ar)",
+   "license": "Domaine public · transcription CC BY-SA",
+   "desc": {
+    "fr": "La Sîra la plus célèbre, version révisée par Ibn Hishâm de l’œuvre d’Ibn Isḥāq. Cette édition contient les chapitres du premier volume disponibles sur Wikisource : la généalogie, l’Arabie avant l’islam et les premières années.",
+    "en": "The most famous Seerah, Ibn Hisham’s edition of Ibn Ishaq’s work. This edition holds the first-volume chapters available on Wikisource: genealogy, Arabia before Islam and the early years.",
+    "ar": "أشهر كتب السيرة، تهذيب ابن هشام لسيرة ابن إسحاق. تضم هذه النسخة فصول المجلد الأول المتاحة في ويكي مصدر."
+   },
+   "chapters": 16,
+   "chars": 40499,
+   "cover": "covers/ibn_hisham.jpg"
+  },
+  {
+   "id": "ibn_hibban",
+   "title": "السيرة النبوية وأخبار الخلفاء",
+   "author": "ابن حبان البستي (ت 354 هـ)",
+   "lang": "ar",
+   "cat": "sira",
+   "era": "IVe s. H",
+   "source": "Wikisource (ar)",
+   "license": "Domaine public · transcription CC BY-SA",
+   "desc": {
+    "fr": "La Sîra complète par le grand traditionniste Ibn Ḥibbān, de la naissance du Prophète ﷺ à sa mort, suivie de l’histoire des califes. Un récit clair et chronologique, année par année.",
+    "en": "The complete Seerah by the great hadith scholar Ibn Hibban, from the Prophet’s ﷺ birth to his death, followed by the history of the caliphs. A clear, year-by-year account.",
+    "ar": "السيرة النبوية كاملة للإمام ابن حبان، من المولد إلى الوفاة، ثم أخبار الخلفاء، مرتبة على السنين."
+   },
+   "chapters": 66,
+   "chars": 465095,
+   "cover": "covers/ibn_hibban.jpg"
+  },
+  {
+   "id": "mukhtasar_sira",
+   "title": "مختصر سيرة الرسول ﷺ",
+   "author": "محمد بن عبد الوهاب (ت 1206 هـ)",
+   "lang": "ar",
+   "cat": "sira",
+   "era": "XIIe s. H",
+   "source": "Wikisource (ar)",
+   "license": "Domaine public · transcription CC BY-SA",
+   "desc": {
+    "fr": "Un abrégé de la Sîra, de l’Arabie avant l’islam jusqu’aux califes bien guidés, tiré d’Ibn Hishâm et d’autres sources anciennes. Idéal pour une première lecture en arabe.",
+    "en": "A concise Seerah, from Arabia before Islam to the rightly guided caliphs, drawn from Ibn Hisham and other early sources. A good first read in Arabic.",
+    "ar": "مختصر في السيرة من الجاهلية إلى الخلفاء الراشدين، مأخوذ من سيرة ابن هشام وغيرها."
+   },
+   "chapters": 89,
+   "chars": 301726,
+   "cover": "covers/mukhtasar_sira.jpg"
+  },
+  {
+   "id": "sayyidna",
+   "title": "محمد رسول الله ﷺ",
+   "author": "محمد رضا (ت 1369 هـ)",
+   "lang": "ar",
+   "cat": "sira",
+   "era": "XIVe s. H",
+   "source": "Wikisource (ar), « سيدنا محمد صلى الله عليه وسلم »",
+   "license": "Domaine public · transcription CC BY-SA",
+   "desc": {
+    "fr": "Une Sîra moderne et complète, en arabe clair, par le bibliothécaire égyptien Muḥammad Riḍā : l’Arabie, la naissance, la révélation, l’Hégire, toutes les expéditions, la mort du Prophète ﷺ, ses épouses et ses qualités. Le meilleur point de départ en arabe.",
+    "en": "A complete modern Seerah in clear Arabic by the Egyptian librarian Muhammad Rida: Arabia, the birth, revelation, Hijra, every expedition, the Prophet’s ﷺ death, his wives and his qualities. The best starting point in Arabic.",
+    "ar": "سيرة حديثة كاملة بأسلوب واضح لمحمد رضا: بلاد العرب، المولد، البعثة، الهجرة، الغزوات، الوفاة، أزواجه ﷺ وشمائله. أفضل بداية للقراءة بالعربية."
+   },
+   "chapters": 58,
+   "chars": 450251,
+   "cover": "covers/sayyidna.jpg"
+  },
+  {
+   "id": "dinet_en",
+   "title": "The Life of Mohammad, the Prophet of Allah",
+   "author": "E. Dinet & Sliman Ben Ibrahim",
+   "lang": "en",
+   "cat": "sira",
+   "era": "1918",
+   "source": "Project Gutenberg #39523",
+   "license": "Public domain",
+   "desc": {
+    "fr": "Biographie écrite en 1918 par le peintre Étienne Dinet, converti à l’islam, et son ami Sliman Ben Ibrahim, à partir des sources musulmanes (Ibn Hishâm, Ibn Saʿd, al-Ḥalabī). Version anglaise.",
+    "en": "Written in 1918 by the painter Étienne Dinet, a convert to Islam, and his friend Sliman Ben Ibrahim, from the Muslim sources (Ibn Hisham, Ibn Sa’d, al-Halabi). English edition.",
+    "ar": "سيرة كتبها الرسام إتيان دينيه (ناصر الدين) بعد إسلامه مع صديقه سليمان بن إبراهيم سنة 1918 اعتمادًا على المصادر الإسلامية. النسخة الإنجليزية."
+   },
+   "chapters": 23,
+   "chars": 604691,
+   "cover": "covers/dinet_en.jpg"
+  },
+  {
+   "id": "halabiya1",
+   "title": "السيرة الحلبية (الأول)",
+   "author": "علي بن برهان الدين الحلبي (ت 1044 هـ)",
+   "lang": "ar",
+   "cat": "sira",
+   "era": "XIe s. H",
+   "source": "Wikisource (ar)",
+   "license": "Domaine public · transcription CC BY-SA",
+   "desc": {
+    "fr": "Volume 1 sur 4 de « Insān al-ʿUyūn », la grande Sîra d’al-Ḥalabī, qui rassemble et compare les récits d’Ibn Hishâm, d’Ibn Saʿd et des autres historiens. C’est la source principale de Dinet. Très détaillée, pour aller plus loin.",
+    "en": "Volume 1 of 4 of “Insan al-Uyun”, al-Halabi’s great Seerah, which gathers and compares the accounts of Ibn Hisham, Ibn Sa’d and other historians. Dinet’s main source. Very detailed, for going deeper.",
+    "ar": "الجزء الأول من أربعة من «إنسان العيون في سيرة الأمين المأمون»، السيرة الحلبية الجامعة لروايات ابن هشام وابن سعد وغيرهما."
+   },
+   "chapters": 32,
+   "chars": 764519,
+   "cover": "covers/halabiya1.jpg"
+  },
+  {
+   "id": "halabiya2",
+   "title": "السيرة الحلبية (الثاني)",
+   "author": "علي بن برهان الدين الحلبي (ت 1044 هـ)",
+   "lang": "ar",
+   "cat": "sira",
+   "era": "XIe s. H",
+   "source": "Wikisource (ar)",
+   "license": "Domaine public · transcription CC BY-SA",
+   "desc": {
+    "fr": "Volume 2 sur 4 de « Insān al-ʿUyūn », la grande Sîra d’al-Ḥalabī, qui rassemble et compare les récits d’Ibn Hishâm, d’Ibn Saʿd et des autres historiens. C’est la source principale de Dinet. Très détaillée, pour aller plus loin.",
+    "en": "Volume 2 of 4 of “Insan al-Uyun”, al-Halabi’s great Seerah, which gathers and compares the accounts of Ibn Hisham, Ibn Sa’d and other historians. Dinet’s main source. Very detailed, for going deeper.",
+    "ar": "الجزء الثاني من أربعة من «إنسان العيون في سيرة الأمين المأمون»، السيرة الحلبية الجامعة لروايات ابن هشام وابن سعد وغيرهما."
+   },
+   "chapters": 24,
+   "chars": 729259,
+   "cover": "covers/halabiya2.jpg"
+  },
+  {
+   "id": "halabiya3",
+   "title": "السيرة الحلبية (الثالث)",
+   "author": "علي بن برهان الدين الحلبي (ت 1044 هـ)",
+   "lang": "ar",
+   "cat": "sira",
+   "era": "XIe s. H",
+   "source": "Wikisource (ar)",
+   "license": "Domaine public · transcription CC BY-SA",
+   "desc": {
+    "fr": "Volume 3 sur 4 de « Insān al-ʿUyūn », la grande Sîra d’al-Ḥalabī, qui rassemble et compare les récits d’Ibn Hishâm, d’Ibn Saʿd et des autres historiens. C’est la source principale de Dinet. Très détaillée, pour aller plus loin.",
+    "en": "Volume 3 of 4 of “Insan al-Uyun”, al-Halabi’s great Seerah, which gathers and compares the accounts of Ibn Hisham, Ibn Sa’d and other historians. Dinet’s main source. Very detailed, for going deeper.",
+    "ar": "الجزء الثالث من أربعة من «إنسان العيون في سيرة الأمين المأمون»، السيرة الحلبية الجامعة لروايات ابن هشام وابن سعد وغيرهما."
+   },
+   "chapters": 31,
+   "chars": 776543,
+   "cover": "covers/halabiya3.jpg"
+  },
+  {
+   "id": "halabiya4",
+   "title": "السيرة الحلبية (الرابع)",
+   "author": "علي بن برهان الدين الحلبي (ت 1044 هـ)",
+   "lang": "ar",
+   "cat": "sira",
+   "era": "XIe s. H",
+   "source": "Wikisource (ar)",
+   "license": "Domaine public · transcription CC BY-SA",
+   "desc": {
+    "fr": "Volume 4 sur 4 de « Insān al-ʿUyūn », la grande Sîra d’al-Ḥalabī, qui rassemble et compare les récits d’Ibn Hishâm, d’Ibn Saʿd et des autres historiens. C’est la source principale de Dinet. Très détaillée, pour aller plus loin.",
+    "en": "Volume 4 of 4 of “Insan al-Uyun”, al-Halabi’s great Seerah, which gathers and compares the accounts of Ibn Hisham, Ibn Sa’d and other historians. Dinet’s main source. Very detailed, for going deeper.",
+    "ar": "الجزء الرابع من أربعة من «إنسان العيون في سيرة الأمين المأمون»، السيرة الحلبية الجامعة لروايات ابن هشام وابن سعد وغيرهما."
+   },
+   "chapters": 35,
+   "chars": 611371,
+   "cover": "covers/halabiya4.jpg"
+  },
+  {
+   "id": "zad1",
+   "title": "زاد المعاد في هدي خير العباد (الأول)",
+   "author": "ابن قيم الجوزية (ت 751 هـ)",
+   "lang": "ar",
+   "cat": "shamail",
+   "era": "VIIIe s. H",
+   "source": "Wikisource (ar)",
+   "license": "Domaine public · transcription CC BY-SA",
+   "desc": {
+    "fr": "Volume 1 sur 5 du célèbre ouvrage d’Ibn al-Qayyim sur la guidance du Prophète ﷺ : sa vie, son adoration, ses expéditions, ses jugements et sa médecine.",
+    "en": "Volume 1 of 5 of Ibn al-Qayyim’s famous work on the guidance of the Prophet ﷺ: his life, worship, expeditions, rulings and medicine.",
+    "ar": "المجلد الأول من خمسة من كتاب ابن القيم في هدي النبي ﷺ: سيرته وعبادته وغزواته وأقضيته وطبه."
+   },
+   "chapters": 50,
+   "chars": 481267,
+   "cover": "covers/zad1.jpg"
+  },
+  {
+   "id": "zad2",
+   "title": "زاد المعاد في هدي خير العباد (الثاني)",
+   "author": "ابن قيم الجوزية (ت 751 هـ)",
+   "lang": "ar",
+   "cat": "shamail",
+   "era": "VIIIe s. H",
+   "source": "Wikisource (ar)",
+   "license": "Domaine public · transcription CC BY-SA",
+   "desc": {
+    "fr": "Volume 2 sur 5 du célèbre ouvrage d’Ibn al-Qayyim sur la guidance du Prophète ﷺ : sa vie, son adoration, ses expéditions, ses jugements et sa médecine.",
+    "en": "Volume 2 of 5 of Ibn al-Qayyim’s famous work on the guidance of the Prophet ﷺ: his life, worship, expeditions, rulings and medicine.",
+    "ar": "المجلد الثاني من خمسة من كتاب ابن القيم في هدي النبي ﷺ: سيرته وعبادته وغزواته وأقضيته وطبه."
+   },
+   "chapters": 41,
+   "chars": 463617,
+   "cover": "covers/zad2.jpg"
+  },
+  {
+   "id": "zad3",
+   "title": "زاد المعاد في هدي خير العباد (الثالث)",
+   "author": "ابن قيم الجوزية (ت 751 هـ)",
+   "lang": "ar",
+   "cat": "shamail",
+   "era": "VIIIe s. H",
+   "source": "Wikisource (ar)",
+   "license": "Domaine public · transcription CC BY-SA",
+   "desc": {
+    "fr": "Volume 3 sur 5 du célèbre ouvrage d’Ibn al-Qayyim sur la guidance du Prophète ﷺ : sa vie, son adoration, ses expéditions, ses jugements et sa médecine. Le volume 3 raconte les expéditions.",
+    "en": "Volume 3 of 5 of Ibn al-Qayyim’s famous work on the guidance of the Prophet ﷺ: his life, worship, expeditions, rulings and medicine. Volume 3 covers the expeditions.",
+    "ar": "المجلد الثالث من خمسة من كتاب ابن القيم في هدي النبي ﷺ: سيرته وعبادته وغزواته وأقضيته وطبه."
+   },
+   "chapters": 89,
+   "chars": 784423,
+   "cover": "covers/zad3.jpg"
+  },
+  {
+   "id": "zad4",
+   "title": "زاد المعاد في هدي خير العباد (الرابع)",
+   "author": "ابن قيم الجوزية (ت 751 هـ)",
+   "lang": "ar",
+   "cat": "shamail",
+   "era": "VIIIe s. H",
+   "source": "Wikisource (ar)",
+   "license": "Domaine public · transcription CC BY-SA",
+   "desc": {
+    "fr": "Volume 4 sur 5 du célèbre ouvrage d’Ibn al-Qayyim sur la guidance du Prophète ﷺ : sa vie, son adoration, ses expéditions, ses jugements et sa médecine.",
+    "en": "Volume 4 of 5 of Ibn al-Qayyim’s famous work on the guidance of the Prophet ﷺ: his life, worship, expeditions, rulings and medicine.",
+    "ar": "المجلد الرابع من خمسة من كتاب ابن القيم في هدي النبي ﷺ: سيرته وعبادته وغزواته وأقضيته وطبه."
+   },
+   "chapters": 77,
+   "chars": 453477,
+   "cover": "covers/zad4.jpg"
+  },
+  {
+   "id": "zad5",
+   "title": "زاد المعاد في هدي خير العباد (الخامس)",
+   "author": "ابن قيم الجوزية (ت 751 هـ)",
+   "lang": "ar",
+   "cat": "shamail",
+   "era": "VIIIe s. H",
+   "source": "Wikisource (ar)",
+   "license": "Domaine public · transcription CC BY-SA",
+   "desc": {
+    "fr": "Volume 5 sur 5 du célèbre ouvrage d’Ibn al-Qayyim sur la guidance du Prophète ﷺ : sa vie, son adoration, ses expéditions, ses jugements et sa médecine.",
+    "en": "Volume 5 of 5 of Ibn al-Qayyim’s famous work on the guidance of the Prophet ﷺ: his life, worship, expeditions, rulings and medicine.",
+    "ar": "المجلد الخامس من خمسة من كتاب ابن القيم في هدي النبي ﷺ: سيرته وعبادته وغزواته وأقضيته وطبه."
+   },
+   "chapters": 85,
+   "chars": 966153,
+   "cover": "covers/zad5.jpg"
+  }
+ ]
+}
